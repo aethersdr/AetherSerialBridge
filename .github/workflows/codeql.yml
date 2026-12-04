@@ -85,4 +85,4 @@ jobs:
         run: cmake --build build
 
       - name: Perform CodeQL Analysis
-        uses: github/codeql-action/analyze@7c1e4cf0b20d7c1872b26569c00ba908797a59bf
+        uses: github/codeql-action/analyze@7bac640ac6f64ac363059485c29a32930e1abf66
